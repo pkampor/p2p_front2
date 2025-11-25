@@ -1,0 +1,12 @@
+.authLayout {
+  display: flex;
+  width: 100%;
+  height: calc(100vh - 120px); /* Adjust based on your header and footer height */
+  position: relative;
+}
+
+.contentContainer {
+  flex: 1;
+  padding: 24px;
+  overflow: auto;
+}

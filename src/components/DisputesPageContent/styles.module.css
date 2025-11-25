@@ -1,0 +1,111 @@
+.container {
+  width: 100%;
+  max-width: 1200px;
+  padding: 24px;
+  margin: 0 auto;
+}
+
+.pageTitle {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: var(--foreground);
+}
+
+.pageDescription {
+  color: var(--foreground-secondary);
+  margin-bottom: 24px;
+  font-size: 16px;
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.statCard {
+  background-color: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 20px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.statCard:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px var(--card-shadow);
+}
+
+.statLabel {
+  font-size: 14px;
+  color: var(--foreground-secondary);
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.statIcon {
+  font-size: 18px;
+}
+
+.statValue {
+  font-size: 28px;
+  font-weight: 600;
+  color: var(--foreground);
+  margin-bottom: 4px;
+}
+
+.statSubtext {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+/* Stat card color variants */
+.statCard.warning .statValue {
+  color: #faad14;
+}
+
+.statCard.danger .statValue {
+  color: var(--error);
+}
+
+.statCard.info .statValue {
+  color: var(--primary-color);
+}
+
+.statCard.success .statValue {
+  color: var(--success);
+}
+
+.loadingState {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 0;
+  color: var(--foreground-secondary);
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 16px;
+  }
+  
+  .pageTitle {
+    font-size: 20px;
+  }
+  
+  .pageDescription {
+    font-size: 14px;
+  }
+  
+  .statsGrid {
+    grid-template-columns: 1fr;
+  }
+  
+  .statValue {
+    font-size: 24px;
+  }
+}

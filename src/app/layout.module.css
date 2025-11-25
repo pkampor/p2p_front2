@@ -1,0 +1,20 @@
+.layoutContainer {
+  display: flex;
+  min-height: calc(100vh - 120px); /* Adjust based on your header and footer height */
+}
+
+.mainContent {
+  flex: 1;
+  padding: 24px;
+}
+
+/* For authenticated pages with sidebar */
+.appLayout {
+  display: flex;
+  width: 100%;
+}
+
+.pageContent {
+  flex: 1;
+  padding: 24px;
+}

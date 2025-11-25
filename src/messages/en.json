@@ -1,0 +1,188 @@
+{
+  "landing": {
+    "nav": {
+      "features": "Features",
+      "howItWorks": "How It Works",
+      "benefits": "Benefits",
+      "signIn": "Sign In"
+    },
+    "hero": {
+      "title": {
+        "automated": "Automated",
+        "rest": "Crypto-to-Fiat Payment Processing"
+      },
+      "description": "Professional merchant solution for crypto exchanges. Seamlessly process fiat payouts for your customers' crypto-to-cash exchange requests with our automated infrastructure.",
+      "getStarted": "Get Started",
+      "learnMore": "Learn More",
+      "stats": {
+        "uptime": "Uptime",
+        "monthlyVolume": "Monthly Volume",
+        "support": "Support"
+      },
+      "card": {
+        "title": "Payment Processing",
+        "instantVerification": "Instant Verification",
+        "autoProcessing": "Auto Processing",
+        "realtimeUpdates": "Real-time Updates"
+      }
+    },
+    "features": {
+      "title": "Powerful Features",
+      "description": "Everything you need to manage crypto-to-fiat transactions efficiently",
+      "items": {
+        "instantProcessing": {
+          "title": "Instant Processing",
+          "description": "Automated transaction processing with real-time status updates and instant notifications."
+        },
+        "secureCompliant": {
+          "title": "Secure & Compliant",
+          "description": "Bank-grade security with full compliance to financial regulations and KYC/AML requirements."
+        },
+        "advancedAnalytics": {
+          "title": "Advanced Analytics",
+          "description": "Comprehensive reporting and analytics to track performance and optimize your operations."
+        },
+        "multiBankSupport": {
+          "title": "Multi-Bank Support",
+          "description": "Connect multiple bank accounts and payment methods for maximum flexibility."
+        },
+        "mobileManagement": {
+          "title": "Mobile Management",
+          "description": "Manage devices and monitor transactions on the go with our mobile-ready platform."
+        },
+        "competitiveRates": {
+          "title": "Competitive Rates",
+          "description": "Low commission fees with transparent pricing and no hidden charges."
+        }
+      }
+    },
+    "howItWorks": {
+      "title": "How It Works",
+      "description": "Simple integration process to start processing payments",
+      "steps": {
+        "step1": {
+          "title": "Exchange Receives Request",
+          "description": "Customer submits crypto-to-cash exchange request on your platform"
+        },
+        "step2": {
+          "title": "API Integration",
+          "description": "Your exchange sends the request to Mikassa via our secure API"
+        },
+        "step3": {
+          "title": "Automated Processing",
+          "description": "Our system processes the fiat payout through connected bank accounts"
+        },
+        "step4": {
+          "title": "Instant Confirmation",
+          "description": "Customer receives payment and both parties get real-time notifications"
+        }
+      }
+    },
+    "benefits": {
+      "title": "Why Choose Mikassa for Your Exchange?",
+      "items": {
+        "reduceCosts": {
+          "title": "Reduce Operational Costs",
+          "description": "Eliminate manual processing and reduce staff overhead"
+        },
+        "scaleEffortlessly": {
+          "title": "Scale Effortlessly",
+          "description": "Handle thousands of transactions without additional resources"
+        },
+        "improveSatisfaction": {
+          "title": "Improve Customer Satisfaction",
+          "description": "Fast, reliable payouts lead to happy customers and repeat business"
+        },
+        "completeTransparency": {
+          "title": "Complete Transparency",
+          "description": "Real-time tracking and comprehensive reporting for all transactions"
+        }
+      },
+      "metrics": {
+        "title": "Performance Metrics",
+        "avgProcessing": "Avg. Processing Time",
+        "successRate": "Success Rate",
+        "activeMerchants": "Active Merchants"
+      }
+    },
+    "cta": {
+      "title": "Ready to Get Started?",
+      "description": "Join hundreds of crypto exchanges already using Mikassa to process their fiat payouts.",
+      "button": "Start Processing Now"
+    },
+    "footer": {
+      "description": "Professional merchant solution for crypto exchanges",
+      "product": "Product",
+      "company": "Company",
+      "legal": "Legal",
+      "about": "About Us",
+      "contact": "Contact",
+      "support": "Support",
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Service",
+      "compliance": "Compliance",
+      "copyright": "© 2025 Mikassa. All rights reserved."
+    }
+  },
+  "login": {
+    "title": "Sign in",
+    "username": {
+      "label": "Username",
+      "placeholder": "Enter your username",
+      "required": "Username is required",
+      "maxLength": "Username cannot exceed 255 characters"
+    },
+    "password": {
+      "label": "Password",
+      "placeholder": "Enter your password",
+      "required": "Password is required",
+      "maxLength": "Password cannot exceed 255 characters"
+    },
+    "submit": "Sign in",
+    "submitting": "Signing in...",
+    "errors": {
+      "loginFailed": "Login failed",
+      "networkError": "Network error. Please try again."
+    }
+  },
+  "sidebar": {
+    "main": "Main",
+    "deals": "Deals",
+    "disputes": "Disputes",
+    "bankProfiles": "Bank profiles",
+    "requisites": "Requisites",
+    "devices": "Devices",
+    "finance": "Finance",
+    "messages": "Messages",
+    "referrals": "Referrals",
+    "reports": "Reports",
+    "support": "Support"
+  },
+  "homePage": {
+    "welcome": "Welcome, {name}!",
+    "balance": "Balance",
+    "completedDeals": "Completed Deals",
+    "totalTurnover": "Total Turnover",
+    "usdtPrice": "USDT Price",
+    "quickActions": {
+      "title": "Quick Actions",
+      "createDeal": {
+        "title": "Create New Deal",
+        "description": "Start a new transaction with another user"
+      },
+      "viewReports": {
+        "title": "View Reports",
+        "description": "Check your performance and statistics"
+      },
+      "inviteReferrals": {
+        "title": "Invite Referrals",
+        "description": "Share your referral code and earn"
+      }
+    },
+    "recentActivity": {
+      "title": "Recent Activity",
+      "hasActivity": "Your recent transactions and activity will be shown here",
+      "noActivity": "No recent activity to display"
+    }
+  }
+}

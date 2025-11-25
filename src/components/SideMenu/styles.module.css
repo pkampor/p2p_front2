@@ -1,0 +1,54 @@
+.sideMenu {
+  width: 250px;
+  height: 100%;
+  background-color: var(--background-secondary);
+  border-right: 1px solid var(--border-color);
+  padding: 16px 0;
+}
+
+.nav {
+  padding: 0 8px;
+}
+
+.menuList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.menuItem {
+  margin-bottom: 4px;
+}
+
+.menuLink {
+  display: flex;
+  align-items: center;
+  padding: 10px 16px;
+  text-decoration: none;
+  color: var(--foreground);
+  border-radius: 6px;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.menuLink:hover {
+  background-color: var(--hover-color);
+}
+
+.menuLink.active {
+  background-color: var(--primary-color);
+  color: var(--background);
+}
+
+.menuIcon {
+  margin-right: 12px;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+}
+
+.menuText {
+  font-size: 14px;
+  font-weight: 500;
+}

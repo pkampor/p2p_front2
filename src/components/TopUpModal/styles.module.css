@@ -1,0 +1,183 @@
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  padding: 20px;
+}
+
+.modalContent {
+  background-color: var(--card-bg);
+  border-radius: 12px;
+  width: 100%;
+  max-width: 500px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.modalHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.modalTitle {
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--foreground);
+  margin: 0;
+}
+
+.closeButton {
+  background: transparent;
+  border: none;
+  font-size: 24px;
+  color: var(--foreground-secondary);
+  cursor: pointer;
+  padding: 4px 8px;
+  transition: all 0.2s ease;
+  border-radius: 4px;
+}
+
+.closeButton:hover {
+  background-color: var(--background-secondary);
+  color: var(--foreground);
+}
+
+.modalBody {
+  padding: 24px;
+}
+
+.infoSection {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.cryptoIcon {
+  font-size: 64px;
+  margin-bottom: 16px;
+  color: var(--accent);
+}
+
+.cryptoTitle {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--foreground);
+  margin-bottom: 8px;
+}
+
+.cryptoDescription {
+  color: var(--foreground-secondary);
+  font-size: 14px;
+}
+
+.walletSection {
+  margin-bottom: 24px;
+}
+
+.walletLabel {
+  display: block;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--foreground);
+  margin-bottom: 8px;
+}
+
+.walletBox {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background-color: var(--background-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 12px;
+}
+
+.walletAddress {
+  flex: 1;
+  font-family: 'Courier New', monospace;
+  font-size: 13px;
+  color: var(--foreground);
+  word-break: break-all;
+  line-height: 1.5;
+}
+
+.copyButton {
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.copyButton:hover {
+  background: var(--accent-hover);
+  transform: translateY(-1px);
+}
+
+.copyButton.copied {
+  background: var(--success);
+}
+
+.walletInfo {
+  background-color: var(--background-secondary);
+  border-radius: 8px;
+  margin-bottom: 24px;
+}
+
+.infoItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+}
+
+.infoLabel {
+  color: var(--foreground-secondary);
+  font-size: 14px;
+}
+
+.infoValue {
+  color: var(--foreground);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.warningBox {
+  display: flex;
+  gap: 12px;
+  background-color: rgba(250, 173, 20, 0.1);
+  border: 1px solid rgba(250, 173, 20, 0.3);
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.warningIcon {
+  font-size: 24px;
+  flex-shrink: 0;
+}
+
+.warningText {
+  color: var(--foreground);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.warningText strong {
+  color: #faad14;
+}

@@ -1,0 +1,353 @@
+.container {
+  width: 100%;
+  max-width: 1200px;
+  padding: 24px;
+  margin: 0 auto;
+}
+
+.pageTitle {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: var(--foreground);
+}
+
+.pageDescription {
+  color: var(--foreground-secondary);
+  margin-bottom: 24px;
+  font-size: 16px;
+}
+
+/* Stats Section */
+.statsContainer {
+  margin-bottom: 32px;
+}
+
+.sectionTitle {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 16px;
+  color: var(--foreground);
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 20px;
+}
+
+.statCard {
+  background: var(--background-secondary);
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.statCard:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.balanceCard {
+  grid-column: span 2;
+  background: linear-gradient(135deg, var(--accent) 0%, var(--accent-hover) 100%);
+  color: #fff;
+  padding: 24px;
+}
+
+.balanceHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 20px;
+}
+
+.balanceTitle {
+  font-size: 14px;
+  font-weight: 500;
+  opacity: 0.9;
+  margin-bottom: 8px;
+}
+
+.balanceValue {
+  font-size: 36px;
+  font-weight: 700;
+  margin: 0;
+  color: #fff;
+}
+
+.topUpButton {
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.topUpButton:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.topUpIcon {
+  font-size: 18px;
+}
+
+.balanceFooter {
+  display: flex;
+  gap: 24px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.balanceDetail {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.balanceLabel {
+  font-size: 12px;
+  opacity: 0.8;
+}
+
+.balanceAmount {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .balanceCard {
+    grid-column: span 1;
+  }
+  
+  .balanceHeader {
+    flex-direction: column;
+    gap: 16px;
+  }
+  
+  .topUpButton {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+/* Referral Section */
+.referralSection {
+  margin-top: 32px;
+  margin-bottom: 32px;
+}
+
+.referralCard {
+  background: var(--background-secondary);
+  border-radius: 8px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s, box-shadow 0.2s;
+  max-width: 500px;
+}
+
+.referralCard:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.referralHeader {
+  display: flex;
+  align-items: center;
+  margin-bottom: 16px;
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 12px;
+}
+
+.referralIcon {
+  font-size: 32px;
+  margin-right: 16px;
+  color: var(--primary-color);
+}
+
+.referralHeader h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0;
+  color: var(--foreground);
+}
+
+.referralContent {
+  padding-top: 8px;
+}
+
+.referralItem {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  padding: 8px 0;
+  border-bottom: 1px solid rgba(0,0,0,0.05);
+}
+
+.referralItem:last-child {
+  margin-bottom: 0;
+  border-bottom: none;
+}
+
+.referralLabel {
+  color: var(--foreground-secondary);
+  font-size: 14px;
+}
+
+.referralValue {
+  font-weight: 600;
+  color: var(--foreground);
+  font-size: 16px;
+}
+
+.statLabel {
+  font-size: 14px;
+  color: var(--foreground-secondary);
+  margin-bottom: 8px;
+}
+
+.statValue {
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--foreground);
+}
+
+/* Operations Table */
+.tableContainer {
+  background: var(--background-secondary);
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  margin-top: 16px;
+}
+
+.operationsTable {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.tableHeader {
+  background-color: rgba(0, 0, 0, 0.05);
+  font-weight: 600;
+}
+
+.tableRow {
+  display: grid;
+  grid-template-columns: 0.5fr 0.7fr 1fr 1fr 1.2fr 1.2fr;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.tableCell {
+  display: flex;
+  align-items: center;
+  color: var(--foreground);
+}
+
+.emptyState {
+  text-align: center;
+  padding: 40px 20px;
+  color: var(--foreground-secondary);
+  background-color: var(--background-secondary);
+  border-radius: 8px;
+}
+
+/* Status and Type Badges */
+.statusBadge, .typeBadge {
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 500;
+  display: inline-block;
+}
+
+.statusPending {
+  background-color: #FFF8E1;
+  color: #F57C00;
+}
+
+.statusCompleted {
+  background-color: #E8F5E9;
+  color: #2E7D32;
+}
+
+.statusRejected {
+  background-color: #FFEBEE;
+  color: #C62828;
+}
+
+.typeRegular {
+  background-color: #E3F2FD;
+  color: #1565C0;
+}
+
+.typeTrust {
+  background-color: #E8EAF6;
+  color: #3949AB;
+}
+
+.positiveAmount {
+  color: #2E7D32;
+}
+
+.negativeAmount {
+  color: #C62828;
+}
+
+.loadingState {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 0;
+  color: var(--foreground-secondary);
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 16px;
+  }
+  
+  .pageTitle {
+    font-size: 20px;
+  }
+  
+  .pageDescription {
+    font-size: 14px;
+  }
+  
+  .statsGrid {
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  }
+  
+  .tableRow {
+    grid-template-columns: 0.4fr 0.6fr 0.8fr 0.8fr 1fr 1fr;
+    padding: 10px;
+    font-size: 14px;
+  }
+  
+  .referralCard {
+    width: 100%;
+    padding: 16px;
+  }
+  
+  .referralHeader {
+    padding-bottom: 10px;
+    margin-bottom: 12px;
+  }
+  
+  .referralItem {
+    padding: 6px 0;
+    margin-bottom: 8px;
+  }
+}

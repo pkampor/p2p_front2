@@ -1,0 +1,149 @@
+.container {
+  width: 100%;
+}
+
+.header {
+  margin-bottom: 24px;
+  display: flex;
+  flex-direction: column;
+}
+
+.backButton {
+  display: inline-flex;
+  align-items: center;
+  background: none;
+  border: none;
+  color: var(--accent);
+  cursor: pointer;
+  padding: 0;
+  margin-bottom: 16px;
+  font-size: 14px;
+}
+
+.backButton:hover {
+  text-decoration: underline;
+}
+
+.title {
+  font-size: 24px;
+  font-weight: 600;
+  margin: 0;
+  color: var(--foreground);
+}
+
+.card {
+  background-color: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+.statusHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.statusBadge {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.statusOpen {
+  background-color: rgba(var(--primary-color-rgb), 0.1);
+  color: var(--primary-color);
+}
+
+.statusClosed {
+  background-color: rgba(82, 196, 26, 0.1);
+  color: var(--success);
+}
+
+.statusDispute {
+  background-color: rgba(250, 173, 20, 0.1);
+  color: #faad14;
+}
+
+.statusDecline {
+  background-color: rgba(255, 77, 79, 0.1);
+  color: var(--error);
+}
+
+.dates {
+  font-size: 14px;
+  color: var(--foreground-secondary);
+}
+
+.infoGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 24px;
+}
+
+.infoSection {
+  margin-bottom: 24px;
+}
+
+.sectionTitle {
+  font-size: 16px;
+  font-weight: 500;
+  margin-bottom: 16px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.infoRow {
+  display: flex;
+  margin-bottom: 12px;
+}
+
+.infoLabel {
+  width: 120px;
+  font-weight: 500;
+  color: var(--foreground-secondary);
+  flex-shrink: 0;
+}
+
+.infoValue {
+  color: var(--foreground);
+  word-break: break-word;
+}
+
+.comment {
+  background-color: var(--background-secondary);
+  padding: 12px;
+  border-radius: 4px;
+  color: var(--foreground);
+  font-size: 14px;
+  line-height: 1.5;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .statusHeader {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .infoGrid {
+    grid-template-columns: 1fr;
+  }
+  
+  .infoRow {
+    flex-direction: column;
+  }
+  
+  .infoLabel {
+    width: 100%;
+    margin-bottom: 4px;
+  }
+}
